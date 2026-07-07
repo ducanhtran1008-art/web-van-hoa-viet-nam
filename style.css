@@ -1,0 +1,145 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcf8f2;
+    color: #2c3e50;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #b33939;
+}
+
+#image {
+    width: 100%;
+    max-width: 650px;
+    height: 250px;
+    border: 5px solid #b33939;
+    margin: 0 auto 20px auto;
+    background-color: #d1ccc0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: background-image 0.3s ease;
+    box-sizing: border-box;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.preview {
+    width: 85%;
+    height: 120px;
+    border: 3px solid #cd84f1;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+    object-fit: cover;
+}
+
+.preview:hover, .preview:focus {
+    border-color: #b33939;
+    transform: scale(1.03);
+    outline: none;
+}
+
+footer {
+    margin-top: 30px;
+    color: #7f8c8d;
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   2. MEDIA QUERY CHO MÀN HÌNH MÁY TÍNH BẢNG (TABLET - Từ 772px đến 991px)
+   ========================================================================== */
+@media screen and (min-width: 772px) and (max-width: 991px) {
+    header h1 {
+        font-size: 2.1rem;
+    }
+    #image {
+        width: 90%;
+        height: 340px;
+        font-size: 1.3rem;
+    }
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+        margin: 0 auto;
+        gap: 15px;
+    }
+    .preview {
+        width: 100%;
+        height: 110px;
+    }
+}
+
+/* ==========================================================================
+   3. MEDIA QUERY CHO MÀN HÌNH LỚN / MÁY TÍNH (DESKTOP - Từ 992px trở lên)
+   ========================================================================== */
+@media screen and (min-width: 992px) {
+    header h1 {
+        font-size: 2.6rem;
+    }
+    #image {
+        width: 80%;
+        height: 420px;
+        font-size: 1.6rem;
+        max-width: 700px;
+    }
+    .gallery {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+    .preview {
+        width: 180px;
+        height: 120px;
+    }
+}
+
+/* ==========================================================================
+   4. HỖ TRỢ CHẾ ĐỘ MÀN HÌNH TỐI (DARK MODE - Kích hoạt tự động)
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+        color: #e0e0e0;
+    }
+    header h1 {
+        color: #ff4d4d;
+    }
+    #image {
+        border-color: #ff4d4d;
+        background-color: #2c3e50;
+    }
+    .preview {
+        border-color: #444444;
+    }
+    .preview:hover, .preview:focus {
+        border-color: #ff4d4d;
+    }
+    footer {
+        color: #999999;
+    }
+}

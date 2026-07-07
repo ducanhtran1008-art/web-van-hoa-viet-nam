@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dự Án Tốt Nghiệp Khóa 4 - Sắc Màu Văn Hóa Việt Nam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sắc Màu Văn Hóa Việt Nam</h1>
+    </header>
+
+    <div id="image">
+        Di chuột, chạm hoặc nhấn Tab để khám phá vẻ đẹp văn hóa Việt Nam tại đây.
+    </div>
+
+    <div class="gallery">
+        <img class="preview" 
+             tabindex="0"
+             src="https://images.unsplash.com/photo-1621546730248-cb86fe999f80?w=600" 
+             alt="Áo Dài - Trang phục truyền thống thướt tha, tôn vinh vẻ đẹp con người Việt Nam" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" 
+             tabindex="0"
+             src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=600" 
+             alt="Phở - Tinh hoa ẩm thực Việt vang danh thế giới với hương vị đậm đà truyền thống" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" 
+             tabindex="0"
+             src="https://images.unsplash.com/photo-1528127269322-539801943592?w=600" 
+             alt="Vịnh Hạ Long - Kỳ quan thiên nhiên thế giới, niềm tự hào non sông Việt Nam" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+    </div>
+
+    <footer>
+        <p>© 2026 Thiết kế bởi TRẦN ĐỨC ANH - Đồ án tốt nghiệp thiết kế giao diện linh hoạt</p>
+    </footer>
+
+    <script>
+        function upDate(previewPic) {
+            var displayImage = document.getElementById("image");
+            displayImage.style.backgroundImage = "url('" + previewPic.src + "')";
+            displayImage.innerHTML = previewPic.alt;
+        }
+
+        function unDo() {
+            var displayImage = document.getElementById("image");
+            displayImage.style.backgroundImage = "url('')";
+            displayImage.innerHTML = "Di chuột, chạm hoặc nhấn Tab để khám phá vẻ đẹp văn hóa Việt Nam tại đây.";
+        }
+    </script>
+</body>
+</html>
